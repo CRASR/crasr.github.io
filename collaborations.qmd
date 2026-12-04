@@ -22,7 +22,7 @@ listing:
     image-height: 180px
 ---
 
-Much of our data science work happens with other groups. Project pages below highlight those partnerships and when our code lives in their repositories.
+Project pages below highlight collaborators, partnerships and CRASR-affiliated labs. Sometimes our code lives in their repositories.
 
 ## Partners
 
