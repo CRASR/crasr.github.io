@@ -10,7 +10,7 @@ This site covers CRASR's data science work: the software we use to collect, chec
 ## Data Science Team
 
 <!-- MOre people? Change header because it's just Caleb? -->
-- **Caleb Robbins**: CRASR Assistant Research Scientist. 
+- **[Caleb Robbins](https://robbinscalebj.github.io)**: CRASR Assistant Research Scientist.
 
 ## Working with us
 
